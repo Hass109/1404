@@ -8,6 +8,7 @@ load.html?payload=hen
 load.html?payload=hen&log=1
 load.html?payload=goldhen
 load.html?payload=goldhen&log=1
+bg.jpg
 rpc_worker.js
 js/jb.js
 js/afterglow.js
