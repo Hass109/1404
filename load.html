@@ -1,19 +1,20 @@
 <!doctype html>
-<html lang="en" manifest="cache.appcache">
+<html lang="ar" dir="rtl" manifest="cache.appcache">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>HASS&Gmaing</title>
     <style>
       *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html, body { min-height: 100%; background: #000 url("bg.jpg") center/cover no-repeat fixed; color: #fff; font: 14px/1.7 "Courier New", Courier, monospace; }
-      #brand { padding: 16px 24px; background: transparent; border-bottom: none; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #fff; display:flex; align-items:center; }
-      #brand img { width:24px; height:24px; border-radius:50%; margin-right:12px; background:#fff; }
+      html, body { min-height: 100%; background: #000 url("bg.jpg") center/cover no-repeat fixed; color: #fff; font: 15px/1.7 "Segoe UI", Tahoma, Arial, sans-serif; }
+      
+      #brand { padding: 16px 24px; background: transparent; border-bottom: none; font-size: 15px; font-weight: bold; letter-spacing: 0; color: #fff; display: flex; align-items: center; }
+      #brand img { width: 24px; height: 24px; border-radius: 50%; margin-left: 12px; background: #fff; }
 
       #spin { position: fixed; top: calc(50% + 20px); left: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border: 4px solid #1a1a1a; border-top-color: #fff; border-radius: 50%; animation: spin 1s linear infinite; }
       @keyframes spin { to { transform: rotate(360deg); } }
 
-      #msg { position: fixed; top: 50%; left: 0; right: 0; transform: translateY(-50%); text-align: center; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #f44; display: none; }
+      #msg { position: fixed; top: 50%; left: 0; right: 0; transform: translateY(-50%); text-align: center; font-size: 16px; letter-spacing: 0; color: #f44; display: none; }
 
       #success {
         position: fixed;
@@ -54,16 +55,14 @@
       #success-label {
         font-size: 22px;
         font-weight: bold;
-        letter-spacing: .15em;
-        text-transform: uppercase;
+        letter-spacing: 0;
         color: #0f0;
         animation: fadeUp 0.4s ease 0.2s both;
       }
       #success-sub {
-        font-size: 11px;
-        letter-spacing: .2em;
-        text-transform: uppercase;
-        color: #555;
+        font-size: 13px;
+        letter-spacing: 0;
+        color: #ccc;
         animation: fadeUp 0.4s ease 0.35s both;
       }
       @keyframes popIn {
@@ -91,8 +90,8 @@
       body.log   #msg,
       body.log   #success { display: none; }
       body.log   #wrap    { padding: 24px; }
-      body.log   #state   { display: block; font-size: 16px; font-weight: bold; margin-bottom: 12px; letter-spacing: .1em; }
-      body.log   #out     { display: block; white-space: pre-wrap; font: 12px/1.5 "Courier New", Courier, monospace; background: #0a0a0a; border: 1px solid #1a1a1a; padding: 14px; height: calc(100vh - 110px); overflow: auto; }
+      body.log   #state   { display: block; font-size: 16px; font-weight: bold; margin-bottom: 12px; letter-spacing: 0; }
+      body.log   #out     { display: block; white-space: pre-wrap; font: 13px/1.6 "Segoe UI", Tahoma, Arial, sans-serif; background: #0a0a0a; border: 1px solid #1a1a1a; padding: 14px; height: calc(100vh - 110px); overflow: auto; }
 
       .ok   { color: #0f0; }
       .bad  { color: #f44; }
